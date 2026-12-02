@@ -36,7 +36,7 @@ The Killy server runs on the team's home Kubernetes cluster as a single instance
 
 You need Linux 5.3 or later (the agent signals through a pidfd), `amd64` or `arm64`, and root. The agent only connects out to the Killy server; it opens no port.
 
-Download the binary from the [introduction site](https://killy.sumire-sakamoto.co.jp/download/) (the site serves it, not GitHub, so it stays available when this repository is private), check it and put it in `/usr/local/bin`. For the store release of the app, which connects to `https://killy.sumire.pink`, follow the [support page](https://killy.sumire-sakamoto.co.jp/support/) instead; the steps are the same except for the `--server` URL:
+Download the binary from the [introduction site](https://killy.sumire-sakamoto.co.jp/download/), check it and put it in `/usr/local/bin`. For the store release of the app, which connects to `https://killy.sumire.pink`, follow the [support page](https://killy.sumire-sakamoto.co.jp/support/) instead; the steps are the same except for the `--server` URL:
 
 ```sh
 arch=$(uname -m | sed 's/x86_64/amd64/; s/aarch64/arm64/')
