@@ -306,7 +306,7 @@ gh release upload "$TAG" killy-android.apk -R sumiredc/killy
 
 ```text
 killy/
-├── .kiro/            # steering, specs and hooks for Kiro (committed; settings/ and agents/ stay on the author's machine)
+├── .kiro/            # steering, specs, hooks and agents for Kiro (committed; settings/ stays on the author's machine)
 ├── cmd/killy/        # main: agent, server, summon subcommands
 ├── internal/
 │   ├── proc/         # /proc parsing
